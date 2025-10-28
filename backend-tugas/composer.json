@@ -1,0 +1,7 @@
+{
+  "name": "tugas-app",
+  "description": "Backend PHP untuk upload dan riwayat tugas",
+  "require": {
+    "php": ">=8.0"
+  }
+}
